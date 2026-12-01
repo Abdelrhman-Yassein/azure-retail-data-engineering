@@ -1,0 +1,24 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+
+# Local and downloaded data
+*.csv
+*.parquet
+*.jsonl
+!*.example.json
+
+# Azure secrets / settings
+.env
+.env.*
+*.key
+*.pem
+local.settings.json
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
